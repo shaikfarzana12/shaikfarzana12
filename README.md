@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Farzana Shaik 👋
 
-<!--
-**shaikfarzana12/shaikfarzana12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student
+🤖 Aspiring Software Engineer
+💡 Interested in AI, NLP, Mern Stack, Machine Learning, Robotics and Generative AI
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+I love building intelligent systems using Machine Learning and developing scalable web applications.
+
+
+🧠 Skills
+
+* Python, Java, JavaScript
+* React.js, Node.js
+* MongoDB, MySQL
+* Machine Learning, NLP
+
+
+📌 Projects
+
+* Speech-to-Text System
+* CardConnect (MERN App)
+* Expense Tracker
+* Cultural Platform
+
+
+📫 Contact
+
+📧 farzanashaik912@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/shaik-farzana-b127673a4
+
+
+
